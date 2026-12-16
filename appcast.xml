@@ -20,7 +20,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Dọn dẹp bỏ qua tệp nhật ký của cơ sở dữ liệu và giữ lại dữ liệu dùng chung khi vẫn còn bản sao ứng dụng.</li>
 <li>MacGud ngăn thao tác ngắt màn hình cuối cùng đang hoạt động.</li>
 </ul>
-<p>Yêu cầu Apple Silicon và macOS 14 trở lên. Bản này được ký bằng Apple Development, chưa được Apple notarize.</p>
+<p>Yêu cầu Apple Silicon và macOS 14 trở lên.</p>
 <h2>English</h2>
 <ul>
 <li>Hardware and Cleanup subtabs fill the window width on MacBook Air, MacBook Pro, Mac mini and iMac.</li>
@@ -28,7 +28,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Cleanup skips database log files and preserves shared data when another copy of an app remains installed.</li>
 <li>MacGud prevents disconnecting the last active display.</li>
 </ul>
-<p>Requires Apple silicon and macOS 14 or later. Signed with Apple Development and not notarized by Apple.</p>
+<p>Requires Apple silicon and macOS 14 or later.</p>
 ]]></description>
             <enclosure url="https://github.com/TDung1807/MacGud-Releases/releases/download/v3.6.11/MacGud-3.6.11.dmg" length="4817054" type="application/octet-stream" sparkle:edSignature="X38YRN8AM6Xkbzs4iXwkSIeA92Js8bs8H9L0b3ywVesSeldpNGDwb5Fvv0+DDXqWAslr6Mn6eXcIrb78UdOTDg=="/>
         </item>
@@ -101,6 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +3rZ9U7uN/R0n3dBcEvrUhnbVj3X/FDy8OBEequVhjqGC+/W89NOwdnk0IOi25GbQw5CHwoGQVm2dh3sdvcsCA==
-length: 6676
+edSignature: MTWo+nSqWO00+mTzJ+lBGIWY5eImX5/52ynQUX5SudmLTVv34TCyY5Qsnz9Sbp2eDZbMazozrCsy+FgttK52Bw==
+length: 6537
 -->
