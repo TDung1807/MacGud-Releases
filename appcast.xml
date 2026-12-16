@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacGud</title>
         <sparkle:bundleIdentifier>com.davidnguyen.macgud</sparkle:bundleIdentifier>
         <item>
+            <title>3.6.11</title>
+            <pubDate>Thu, 17 Dec 2026 01:07:06 +0700</pubDate>
+            <sparkle:version>3.6.11</sparkle:version>
+            <sparkle:shortVersionString>3.6.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>MacGud 3.6.11</h2>
+<ul>
+<li>Thanh tab con trong Phần cứng và Dọn dẹp trải đều theo chiều rộng cửa sổ trên MacBook Air, MacBook Pro, Mac mini và iMac.</li>
+<li>Cửa sổ MacGud vừa hơn trên màn hình có ít không gian hiển thị.</li>
+<li>Dọn dẹp bỏ qua tệp nhật ký của cơ sở dữ liệu và giữ lại dữ liệu dùng chung khi vẫn còn bản sao ứng dụng.</li>
+<li>MacGud ngăn thao tác ngắt màn hình cuối cùng đang hoạt động.</li>
+</ul>
+<p>Yêu cầu Apple Silicon và macOS 14 trở lên. Bản này được ký bằng Apple Development, chưa được Apple notarize. Gatekeeper có thể chặn ứng dụng.</p>
+<h2>English</h2>
+<ul>
+<li>Hardware and Cleanup subtabs fill the window width on MacBook Air, MacBook Pro, Mac mini and iMac.</li>
+<li>The popover fits better on screens with limited vertical space.</li>
+<li>Cleanup skips database log files and preserves shared data when another copy of an app remains installed.</li>
+<li>MacGud prevents disconnecting the last active display.</li>
+</ul>
+<p>Requires Apple silicon and macOS 14 or later. Signed with Apple Development and not notarized by Apple. Gatekeeper may block the app.</p>
+]]></description>
+            <enclosure url="https://github.com/TDung1807/MacGud-Releases/releases/download/v3.6.11/MacGud-3.6.11.dmg" length="4817054" type="application/octet-stream" sparkle:edSignature="X38YRN8AM6Xkbzs4iXwkSIeA92Js8bs8H9L0b3ywVesSeldpNGDwb5Fvv0+DDXqWAslr6Mn6eXcIrb78UdOTDg=="/>
+        </item>
+        <item>
             <title>3.6.10</title>
             <pubDate>Wed, 16 Dec 2026 10:59:36 +0700</pubDate>
             <sparkle:version>3.6.10</sparkle:version>
@@ -75,6 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: xvx95z7yHK5BhZlhNI9tg5H54TkyMKIDl/H33PSva/LEfz484Cm8iyX/JYjXhTwlxY3v5p8xZ0UuTTWUgMiiDQ==
-length: 4776
+edSignature: EHwhsCeH3rfv/emtNEJ02zVBI+PQAQcURY4v/GqUIXJ5VunWto1jIWXTEKKYGZfQcA1UYdUeJ/ttKi50Ca3kAA==
+length: 6748
 -->
